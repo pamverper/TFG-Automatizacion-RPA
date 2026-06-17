@@ -28,8 +28,8 @@ El prototipo se apoya en los siguientes componentes:
 
 ## Repositorios relacionados
 
-- [Modelo BPMN del proceso administrativo de gestión del TFG](PEGAR_AQUI_ENLACE_REPOSITORIO_BPMN)
-- [Flujos de Power Automate del prototipo](PEGAR_AQUI_ENLACE_REPOSITORIO_FLUJOS)
+- [Modelo BPMN del proceso administrativo de gestión del TFG](https://github.com/pamverper/TFG-ProcesoBPMN.git)
+- [Flujos de Power Automate del prototipo](https://github.com/pamverper/TFG-PowerAutomate.git)
 
 ## Consideraciones de acceso
 
